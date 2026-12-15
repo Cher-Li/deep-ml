@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T18:57:39.349Z",
+  "generated_at": "2026-12-15T14:13:45.109Z",
   "items": {
     "lab:15": {
       "kind": "lab",
@@ -1541,6 +1541,19 @@
       "path": "math/0043-model-selection-cv-aic-and-bic",
       "first_solved_at": "2026-12-14T18:57:38.459Z",
       "last_pushed_at": "2026-12-14T18:57:38.459Z"
+    },
+    "problem:139": {
+      "kind": "problem",
+      "id": "139",
+      "title": "Elastic Net Regression via Gradient Descent",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/139",
+      "path": "problems/0139-elastic-net-regression-via-gradient-descent",
+      "first_solved_at": "2026-12-15T14:13:44.328Z",
+      "last_pushed_at": "2026-12-15T14:13:44.328Z",
+      "language": "python",
+      "lines": 36
     }
   }
 }
