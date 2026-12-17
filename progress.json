@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T16:29:19.909Z",
+  "generated_at": "2026-12-17T16:44:53.694Z",
   "items": {
     "lab:15": {
       "kind": "lab",
@@ -1567,6 +1567,19 @@
       "last_pushed_at": "2026-12-16T16:29:19.256Z",
       "language": "python",
       "lines": 41
+    },
+    "problem:801": {
+      "kind": "problem",
+      "id": "801",
+      "title": "Polynomial Regression Fit",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/801",
+      "path": "problems/0801-polynomial-regression-fit",
+      "first_solved_at": "2026-12-17T16:44:52.988Z",
+      "last_pushed_at": "2026-12-17T16:44:52.988Z",
+      "language": "python",
+      "lines": 30
     }
   }
 }
