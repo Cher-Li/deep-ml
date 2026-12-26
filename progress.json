@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T14:57:41.556Z",
+  "generated_at": "2026-12-26T15:55:30.734Z",
   "items": {
     "lab:15": {
       "kind": "lab",
@@ -1684,6 +1684,19 @@
       "last_pushed_at": "2026-12-25T14:57:40.681Z",
       "language": "python",
       "lines": 57
+    },
+    "problem:350": {
+      "kind": "problem",
+      "id": "350",
+      "title": "Calculate Explained Variance Ratio for PCA",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/350",
+      "path": "problems/0350-calculate-explained-variance-ratio-for-pca",
+      "first_solved_at": "2026-12-26T15:55:29.897Z",
+      "last_pushed_at": "2026-12-26T15:55:29.897Z",
+      "language": "python",
+      "lines": 26
     }
   }
 }
