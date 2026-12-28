@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T15:07:31.809Z",
+  "generated_at": "2026-12-28T19:45:30.523Z",
   "items": {
     "lab:15": {
       "kind": "lab",
@@ -1710,6 +1710,19 @@
       "last_pushed_at": "2026-12-27T15:07:31.108Z",
       "language": "python",
       "lines": 37
+    },
+    "problem:840": {
+      "kind": "problem",
+      "id": "840",
+      "title": "Implement Stratified K-Fold Cross-Validation",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/840",
+      "path": "problems/0840-implement-stratified-k-fold-cross-validation",
+      "first_solved_at": "2026-12-28T19:45:29.639Z",
+      "last_pushed_at": "2026-12-28T19:45:29.639Z",
+      "language": "python",
+      "lines": 49
     }
   }
 }
