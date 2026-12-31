@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T16:34:18.209Z",
+  "generated_at": "2026-12-31T13:19:05.209Z",
   "items": {
     "lab:15": {
       "kind": "lab",
@@ -1749,6 +1749,17 @@
       "last_pushed_at": "2026-12-30T16:34:17.254Z",
       "language": "python",
       "lines": 45
+    },
+    "math:42": {
+      "kind": "math",
+      "id": "42",
+      "title": "Margins and Soft-Margin SVMs",
+      "difficulty": "medium",
+      "category": "Machine Learning Fundamentals",
+      "url": "https://www.deep-ml.com/math-problems/42",
+      "path": "math/0042-margins-and-soft-margin-svms",
+      "first_solved_at": "2026-12-31T13:19:04.573Z",
+      "last_pushed_at": "2026-12-31T13:19:04.573Z"
     }
   }
 }
