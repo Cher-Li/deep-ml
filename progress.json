@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T13:19:05.209Z",
+  "generated_at": "2027-01-01T21:13:45.965Z",
   "items": {
     "lab:15": {
       "kind": "lab",
@@ -1760,6 +1760,19 @@
       "path": "math/0042-margins-and-soft-margin-svms",
       "first_solved_at": "2026-12-31T13:19:04.573Z",
       "last_pushed_at": "2026-12-31T13:19:04.573Z"
+    },
+    "problem:283": {
+      "kind": "problem",
+      "id": "283",
+      "title": "Implement Hinge Loss for SVM",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/283",
+      "path": "problems/0283-implement-hinge-loss-for-svm",
+      "first_solved_at": "2027-01-01T21:13:45.235Z",
+      "last_pushed_at": "2027-01-01T21:13:45.235Z",
+      "language": "python",
+      "lines": 17
     }
   }
 }
